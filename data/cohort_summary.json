@@ -1,0 +1,153 @@
+{
+ "n_raw": 286,
+ "n_scope": 271,
+ "excluded": {
+  "federal": 6,
+  "wholesale-only": 7,
+  "over 100,000": 2
+ },
+ "classes": [
+  {
+   "label": "25-500",
+   "n": 157,
+   "pop": 29882,
+   "with_elev": 21,
+   "stor_days_med": 1.875,
+   "stor_days_q1": 1.2,
+   "stor_days_q3": 3.3333333333333335,
+   "elev_days_med": 1.6923076923076923,
+   "gpcd_med": 74.8521630874572,
+   "peak_ratio_med": 2.3166666666666664,
+   "nsrc_med": 1.0,
+   "imputed_adu": 17,
+   "imputed_stot": 10
+  },
+  {
+   "label": "501-3,300",
+   "n": 65,
+   "pop": 83235,
+   "with_elev": 34,
+   "stor_days_med": 1.9742489270386265,
+   "stor_days_q1": 1.25,
+   "stor_days_q3": 3.1111111111111116,
+   "elev_days_med": 1.0942036358703024,
+   "gpcd_med": 76.92307692307692,
+   "peak_ratio_med": 2.087574134746573,
+   "nsrc_med": 2.0,
+   "imputed_adu": 3,
+   "imputed_stot": 1
+  },
+  {
+   "label": "3,301-10,000",
+   "n": 28,
+   "pop": 168481,
+   "with_elev": 26,
+   "stor_days_med": 1.7652919908960367,
+   "stor_days_q1": 1.3744689859688868,
+   "stor_days_q3": 2.77943189596167,
+   "elev_days_med": 0.7705283213477352,
+   "gpcd_med": 109.13074434451504,
+   "peak_ratio_med": 1.8594167034909415,
+   "nsrc_med": 4.0,
+   "imputed_adu": 3,
+   "imputed_stot": 0
+  },
+  {
+   "label": "10,001-50,000",
+   "n": 20,
+   "pop": 491431,
+   "with_elev": 20,
+   "stor_days_med": 2.2160807582906386,
+   "stor_days_q1": 1.5056629559395047,
+   "stor_days_q3": 2.487078004228623,
+   "elev_days_med": 1.1989110720209992,
+   "gpcd_med": 106.81259936299702,
+   "peak_ratio_med": 1.6843113848101299,
+   "nsrc_med": 7.0,
+   "imputed_adu": 0,
+   "imputed_stot": 0
+  },
+  {
+   "label": "50,001-100,000",
+   "n": 1,
+   "pop": 52497,
+   "with_elev": 1,
+   "stor_days_med": 1.0762211486849167,
+   "stor_days_q1": 1.0762211486849167,
+   "stor_days_q3": 1.0762211486849167,
+   "elev_days_med": 0.6977992485238861,
+   "gpcd_med": 106.46322647008401,
+   "peak_ratio_med": 1.9162640901771337,
+   "nsrc_med": 7.0,
+   "imputed_adu": 0,
+   "imputed_stot": 0
+  }
+ ],
+ "display_classes": [
+  {
+   "label": "25-500",
+   "n": 157,
+   "pop": 29882,
+   "with_elev": 21,
+   "stor_days_med": 1.875,
+   "stor_days_q1": 1.2,
+   "stor_days_q3": 3.3333333333333335,
+   "elev_days_med": 1.6923076923076923,
+   "gpcd_med": 74.8521630874572,
+   "peak_ratio_med": 2.3166666666666664,
+   "nsrc_med": 1.0,
+   "imputed_adu": 17,
+   "imputed_stot": 10
+  },
+  {
+   "label": "501-3,300",
+   "n": 65,
+   "pop": 83235,
+   "with_elev": 34,
+   "stor_days_med": 1.9742489270386265,
+   "stor_days_q1": 1.25,
+   "stor_days_q3": 3.1111111111111116,
+   "elev_days_med": 1.0942036358703024,
+   "gpcd_med": 76.92307692307692,
+   "peak_ratio_med": 2.087574134746573,
+   "nsrc_med": 2.0,
+   "imputed_adu": 3,
+   "imputed_stot": 1
+  },
+  {
+   "label": "3,301-10,000",
+   "n": 28,
+   "pop": 168481,
+   "with_elev": 26,
+   "stor_days_med": 1.7652919908960367,
+   "stor_days_q1": 1.3744689859688868,
+   "stor_days_q3": 2.77943189596167,
+   "elev_days_med": 0.7705283213477352,
+   "gpcd_med": 109.13074434451504,
+   "peak_ratio_med": 1.8594167034909415,
+   "nsrc_med": 4.0,
+   "imputed_adu": 3,
+   "imputed_stot": 0
+  },
+  {
+   "label": "10,001-100,000",
+   "n": 21,
+   "pop": 543928,
+   "with_elev": 21,
+   "stor_days_med": 2.198698481561822,
+   "stor_days_q1": 1.233366109472304,
+   "stor_days_q3": 2.4309815950920246,
+   "elev_days_med": 1.1908893709327548,
+   "gpcd_med": 106.46322647008401,
+   "peak_ratio_med": 1.733182589033352,
+   "nsrc_med": 7.0,
+   "imputed_adu": 0,
+   "imputed_stot": 0
+  }
+ ],
+ "placement": {
+  "name": 66,
+  "admin": 87,
+  "county": 133
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "n_raw": 969,
+ "excluded": {
+  "federal": 0,
+  "wholesale-only": 0,
+  "over 100,000": 3
+ },
+ "classes": [
+  {
+   "label": "25-500",
+   "n": 480,
+   "in_scope": 480,
+   "pop": 89526
+  },
+  {
+   "label": "501-3,300",
+   "n": 304,
+   "in_scope": 304,
+   "pop": 401419
+  },
+  {
+   "label": "3,301-10,000",
+   "n": 89,
+   "in_scope": 89,
+   "pop": 491519
+  },
+  {
+   "label": "10,001-50,000",
+   "n": 76,
+   "in_scope": 76,
+   "pop": 1584207
+  },
+  {
+   "label": "50,001-100,000",
+   "n": 17,
+   "in_scope": 17,
+   "pop": 1186327
+  },
+  {
+   "label": ">100,000",
+   "n": 3,
+   "in_scope": 0,
+   "pop": 941453
+  }
+ ],
+ "in_scope": 966,
+ "pop_in_scope": 3752998,
+ "named": {
+  "Plymouth": 76546,
+  "South Saint Paul": 20664,
+  "Maple Plain": 2174,
+  "Braham": 1789
+ }
+}
