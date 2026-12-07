@@ -2,7 +2,7 @@
 
 Model, data set and interactive map for the paper:
 
-> A. Cisneros and J. Yang, "Evaluating the Impact of PLC Lockout Cyberattacks against Regional Small and Mid-Sized Water Utilities using a Monte Carlo Consequence Analysis," submitted to IEEE SysCon 2027.
+> A. Cisneros and J. Yang, "Evaluating the Impact of PLC Lockout Cyberattacks against Regional Small and Mid-Sized Water Utilities using a Monte Carlo Consequence Analysis," manuscript prepared for IEEE SysCon 2027.
 
 The model estimates what a coordinated attack that locks operators out of internet-reachable programmable logic controllers (PLCs), like the one reported in July 2026, would cost the community water systems of a region, and how much a three-phase hardening path would reduce that cost. It is applied to the 271 community water systems serving up to 100,000 people in the 13-county Alamo Area of Texas, and checked against 966 Minnesota systems.
 
@@ -48,3 +48,7 @@ To avoid pointing at individual utilities, the published data omit system names,
 - The model contains no attack technique; it describes consequences and defenses.
 - Parameters, sources and assumptions are listed in Table I of the paper and in the `DEFAULTS` block of `model/model.js`.
 - Generative AI (Claude, Anthropic) was used under the authors' direction to assist with implementation; the authors reviewed the code and are responsible for it.
+
+## License
+
+MIT License; see `LICENSE`. Copyright (c) 2026 Adrian Cisneros and Jeong Yang.
